@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" role="img" aria-label="Mood pill columns per day">
+<defs><linearGradient id="mag" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a21caf"/><stop offset="1" stop-color="#f0abfc"/></linearGradient></defs>
+<rect width="920" height="480" fill="#170a14"/>
+<text x="64" y="34" fill="#fdf4ff" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1157 · Children's Diary — mood pills per day</text>
+<text x="64" y="54" fill="#c084b8" font-family="system-ui,sans-serif" font-size="13">Fictional demo · 2026-12-04 → 2026-12-17 · pill height = mood (1–5) · ring = sleep hours · orange dot = symptoms · ★ = milestone</text>
+<g font-family="system-ui,sans-serif">
+<line x1="64" y1="348.4" x2="892" y2="348.4" stroke="#3b1230" stroke-width="1"/><text x="54" y="352.4" fill="#c084b8" font-size="12" text-anchor="end">1</text>
+<line x1="64" y1="280.8" x2="892" y2="280.8" stroke="#3b1230" stroke-width="1"/><text x="54" y="284.8" fill="#c084b8" font-size="12" text-anchor="end">2</text>
+<line x1="64" y1="213.2" x2="892" y2="213.2" stroke="#3b1230" stroke-width="1"/><text x="54" y="217.2" fill="#c084b8" font-size="12" text-anchor="end">3</text>
+<line x1="64" y1="145.6" x2="892" y2="145.6" stroke="#3b1230" stroke-width="1"/><text x="54" y="149.6" fill="#c084b8" font-size="12" text-anchor="end">4</text>
+<line x1="64" y1="78.0" x2="892" y2="78.0" stroke="#3b1230" stroke-width="1"/><text x="54" y="82.0" fill="#c084b8" font-size="12" text-anchor="end">5</text>
+<rect x="78.2" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="78.2" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="93.6" cy="162.5" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="93.6" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="93.6" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-04</text>
+<rect x="137.3" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="137.3" y="78.0" width="30.8" height="338.0" rx="15.4" fill="url(#mag)"/>
+<circle cx="152.7" cy="150.4" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="152.7" y="68.0" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<text x="152.7" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-05</text>
+<text x="152.7" y="460" fill="#facc15" font-size="14" text-anchor="middle">★</text>
+<rect x="196.5" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="196.5" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="211.9" cy="174.6" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="211.9" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="211.9" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-06</text>
+<circle cx="211.9" cy="62" r="5" fill="#fb923c"/>
+<rect x="255.6" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="255.6" y="213.2" width="30.8" height="202.8" rx="15.4" fill="url(#mag)"/>
+<circle cx="271.0" cy="198.7" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="271.0" y="203.2" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+<text x="271.0" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-07</text>
+<circle cx="271.0" cy="62" r="5" fill="#fb923c"/>
+<rect x="314.8" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="314.8" y="280.8" width="30.8" height="135.2" rx="15.4" fill="url(#mag)"/>
+<circle cx="330.1" cy="210.8" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="330.1" y="270.8" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+<text x="330.1" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-08</text>
+<circle cx="330.1" cy="62" r="5" fill="#fb923c"/>
+<rect x="373.9" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="373.9" y="213.2" width="30.8" height="202.8" rx="15.4" fill="url(#mag)"/>
+<circle cx="389.3" cy="186.6" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="389.3" y="203.2" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+<text x="389.3" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-09</text>
+<circle cx="389.3" cy="62" r="5" fill="#fb923c"/>
+<rect x="433.1" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="433.1" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="448.4" cy="174.6" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="448.4" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="448.4" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-10</text>
+<rect x="492.2" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="492.2" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="507.6" cy="162.5" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="507.6" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="507.6" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-11</text>
+<rect x="551.3" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="551.3" y="78.0" width="30.8" height="338.0" rx="15.4" fill="url(#mag)"/>
+<circle cx="566.7" cy="150.4" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="566.7" y="68.0" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<text x="566.7" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-12</text>
+<text x="566.7" y="460" fill="#facc15" font-size="14" text-anchor="middle">★</text>
+<rect x="610.5" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="610.5" y="78.0" width="30.8" height="338.0" rx="15.4" fill="url(#mag)"/>
+<circle cx="625.9" cy="162.5" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="625.9" y="68.0" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<text x="625.9" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-13</text>
+<rect x="669.6" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="669.6" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="685.0" cy="174.6" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="685.0" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="685.0" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-14</text>
+<rect x="728.8" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="728.8" y="78.0" width="30.8" height="338.0" rx="15.4" fill="url(#mag)"/>
+<circle cx="744.1" cy="138.4" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="744.1" y="68.0" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<text x="744.1" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-15</text>
+<rect x="787.9" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="787.9" y="145.6" width="30.8" height="270.4" rx="15.4" fill="url(#mag)"/>
+<circle cx="803.3" cy="174.6" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="803.3" y="135.6" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<text x="803.3" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-16</text>
+<circle cx="803.3" cy="62" r="5" fill="#fb923c"/>
+<rect x="847.1" y="78" width="30.8" height="338" rx="15.4" fill="#2a0f22"/>
+<rect x="847.1" y="78.0" width="30.8" height="338.0" rx="15.4" fill="url(#mag)"/>
+<circle cx="862.4" cy="150.4" r="5.5" fill="#170a14" stroke="#f0abfc" stroke-width="2.5"/>
+<text x="862.4" y="68.0" fill="#fdf4ff" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<text x="862.4" y="440" fill="#e9d5ff" font-size="12" text-anchor="middle">12-17</text>
+<text x="862.4" y="460" fill="#facc15" font-size="14" text-anchor="middle">★</text>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 1157 Children's Diary logo">
+<defs><linearGradient id="mag" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a21caf"/><stop offset="1" stop-color="#f0abfc"/></linearGradient></defs>
+<rect width="192" height="192" rx="42" fill="#170a14"/>
+<rect x="30" y="34" width="24" height="124" rx="12" fill="#2a0f22"/>
+<rect x="30" y="84" width="24" height="74" rx="12" fill="url(#mag)"/>
+<rect x="66" y="34" width="24" height="124" rx="12" fill="#2a0f22"/>
+<rect x="66" y="46" width="24" height="112" rx="12" fill="url(#mag)"/>
+<rect x="102" y="34" width="24" height="124" rx="12" fill="#2a0f22"/>
+<rect x="102" y="96" width="24" height="62" rx="12" fill="url(#mag)"/>
+<rect x="138" y="34" width="24" height="124" rx="12" fill="#2a0f22"/>
+<rect x="138" y="40" width="24" height="118" rx="12" fill="url(#mag)"/>
+<circle cx="78" cy="70" r="7" fill="#170a14" stroke="#fdf4ff" stroke-width="3"/>
+<circle cx="114" cy="24" r="6" fill="#fb923c"/>
+<text x="150" y="176" fill="#facc15" font-family="system-ui,sans-serif" font-size="20" text-anchor="middle">★</text>
+</svg>
